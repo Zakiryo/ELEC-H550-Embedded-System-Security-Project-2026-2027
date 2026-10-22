@@ -28,7 +28,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.strandhogg_1_legitimate.ui.theme.Strandhogg_1_legitimateTheme
 
-// Fake login, no backend. Credentials are shown on screen on purpose.
 private const val USER = "demo"
 private const val PASS = "Demo1234"
 
@@ -116,14 +115,14 @@ fun AccountScreen(modifier: Modifier = Modifier, onLogout: () -> Unit = {}) {
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("Welcome, demo", fontSize = 22.sp, color = MaterialTheme.colorScheme.primary)
+        Text("Welcome back!", fontSize = 22.sp, color = MaterialTheme.colorScheme.primary)
         Text(
-            "Checking account balance",
+            "Account balance",
             fontSize = 14.sp,
             color = MaterialTheme.colorScheme.secondary,
             modifier = Modifier.padding(top = 8.dp, bottom = 4.dp)
         )
-        Text("$1,284.37", fontSize = 36.sp, color = MaterialTheme.colorScheme.primary,
+        Text("$3,495,937,129", fontSize = 36.sp, color = MaterialTheme.colorScheme.primary,
             modifier = Modifier.padding(bottom = 32.dp))
         Button(onClick = onLogout) { Text("Log out") }
     }
