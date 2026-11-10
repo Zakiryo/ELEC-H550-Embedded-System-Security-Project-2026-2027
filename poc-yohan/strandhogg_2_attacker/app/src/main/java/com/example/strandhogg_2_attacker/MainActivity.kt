@@ -5,8 +5,8 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 
-private const val VICTIM_PACKAGE = "com.example.strandhogg_2_legitimate"
-private const val VICTIM_ACTIVITY = "com.example.strandhogg_2_legitimate.MainActivity"
+private const val VICTIM_PACKAGE = "com.example.securebank"
+private const val VICTIM_ACTIVITY = "com.example.securebank.MainActivity"
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
