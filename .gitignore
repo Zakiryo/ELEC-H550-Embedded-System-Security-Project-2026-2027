@@ -1,5 +1,3 @@
-# ===== Android / Gradle build artifacts =====
-# S'applique à tous les sous-projets Android du repo (SecureBank/, strandhogg_1_attacker/, strandhogg_2_attacker/)
 build/
 .gradle/
 .cxx/
@@ -10,26 +8,14 @@ captures/
 *.ap_
 *.dex
 *.class
-
-# Config locale (chemin du SDK, machine-dépendant)
 local.properties
-
-# Sessions du compilateur/daemon Kotlin
 .kotlin/
-
-# ===== IDE (Android Studio / IntelliJ) =====
 .idea/
 *.iml
 *.ipr
 *.iws
-
-# ===== OS =====
 .DS_Store
 Thumbs.db
-
-# ===== Logs =====
 *.log
-
-# ===== Python (capture_server) =====
 __pycache__/
 *.pyc
