@@ -1,5 +1,5 @@
 # ===== Android / Gradle build artifacts =====
-# S'applique à tous les sous-projets Android du repo (poc-yohan/*, etc.)
+# S'applique à tous les sous-projets Android du repo (SecureBank/, strandhogg_1_attacker/, strandhogg_2_attacker/)
 build/
 .gradle/
 .cxx/
@@ -29,3 +29,7 @@ Thumbs.db
 
 # ===== Logs =====
 *.log
+
+# ===== Python (capture_server) =====
+__pycache__/
+*.pyc
